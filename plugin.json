@@ -1,0 +1,17 @@
+{
+  "name": "str-captable-safe-equity-dilution",
+  "displayName": "Modeling Cap Tables, SAFEs, Priced Rounds, and Option Pool Dilution (Mô phỏng Cap Table, SAFE, vòng gọi vốn định giá và pha loãng cổ phần)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/str-captable-safe-equity-dilution",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Modeling Cap Tables, SAFEs, Priced Rounds, and Option Pool Dilution | Mô phỏng Cap Table, SAFE, vòng gọi vốn định giá và pha loãng cổ phần - Tính toán tỷ lệ sở hữu của nhà sáng lập qua",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply str-captable-safe-equity-dilution (Mô phỏng Cap Table, SAFE, vòng gọi vốn định giá và pha loãng cổ phần) to my current task",
+    "Validate inputs and checklist for str-captable-safe-equity-dilution"
+  ]
+}
